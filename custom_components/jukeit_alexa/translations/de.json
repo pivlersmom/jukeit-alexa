@@ -1,0 +1,20 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "JUKEIT mit Alexa verbinden",
+        "description": "Läuft JUKEIT als App (Add-on) in diesem Home Assistant, einfach bestätigen.",
+        "data": {
+          "addon_url": "Adresse von JUKEIT"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "JUKEIT antwortet unter dieser Adresse nicht. Läuft die App?",
+      "too_old": "Diese JUKEIT-Version ist zu alt. Bitte auf 0.61.0 oder neuer aktualisieren."
+    },
+    "abort": {
+      "single_instance_allowed": "Schon eingerichtet."
+    }
+  }
+}

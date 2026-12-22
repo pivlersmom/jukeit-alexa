@@ -1,0 +1,14 @@
+{
+  "domain": "jukeit_alexa",
+  "name": "JUKEIT Alexa",
+  "after_dependencies": ["cloud"],
+  "codeowners": ["@pivlersmom"],
+  "config_flow": true,
+  "dependencies": ["webhook"],
+  "documentation": "https://github.com/pivlersmom/jukeit-alexa",
+  "integration_type": "service",
+  "iot_class": "local_push",
+  "issue_tracker": "https://github.com/pivlersmom/jukeit-alexa/issues",
+  "single_config_entry": true,
+  "version": "1.0.0"
+}
