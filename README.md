@@ -35,6 +35,7 @@ Do not publish the skill. In development mode it works on all Echos of your own 
 ## Good to know
 - The language model contains your own podcasts, playlists, people and speakers. After adding new ones, copy it again and rebuild.
 - The name can be changed in JUKEIT. A single common word such as "Jukebox" is not a good choice: on an Echo Show 15 it opened an app from the store.
+- The sound comes from the assigned speaker. If the Echo itself should play, see the [guide to voice commands](https://github.com/pivlersmom/party-jukebox/blob/main/docs/voice-commands.md), section 4.
 - The name is always needed. A plain "Alexa, play …" still goes to Amazon.
 - Echos in Amazon Kids mode may block the skill. This has not been tested yet.
 
@@ -73,6 +74,7 @@ Mit Nabu Casa brauchst du weder ein AWS-Konto noch einen offenen Port.
 Den Skill nicht veröffentlichen. Im Entwicklungsmodus läuft er auf allen Echos deines eigenen Kontos.
 
 ## Gut zu wissen
+- Der Ton kommt aus dem zugeordneten Lautsprecher. Soll der Echo selbst spielen: [Anleitung Sprachbefehle](https://github.com/pivlersmom/party-jukebox/blob/main/docs/sprachbefehle.de.md), Abschnitt 4.
 - Das Sprachmodell enthält deine eigenen Podcasts, Playlists, Personen und Lautsprecher. Kommen neue dazu: neu kopieren und neu bauen.
 - Den Rufnamen kannst du in JUKEIT ändern. Ein einzelnes Allerweltswort wie „Jukebox“ ist ungünstig: Auf einem Echo Show 15 öffnete sich damit eine App aus dem Store.
 - Der Rufname gehört immer dazu. Ein bloßes „Alexa, spiele …“ geht weiter an Amazon.
