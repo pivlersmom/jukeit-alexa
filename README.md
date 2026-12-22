@@ -4,7 +4,7 @@
 
 Talk to the [JUKEIT](https://github.com/pivlersmom/party-jukebox) jukebox through your Echos:
 
-> "Alexa, ask Jukebox to play the latest episode of … for Max"
+> "Alexa, open my jukebox" – "Play the latest episode of … for Max"
 
 Everyone keeps their own position in a podcast, and the sound comes from the speaker you assigned to the Echo – any speaker in Music Assistant, it does not have to be paired with Alexa.
 
@@ -28,13 +28,14 @@ No AWS account and no open port is needed when you use Nabu Casa.
    - **JSON Editor**: paste the language model, save, **Build skill**
    - **Endpoint**: HTTPS, paste the address into *Default Region*, certificate type *"My development endpoint has a certificate from a trusted certificate authority"*, save
    - **Test**: switch to *Development*
-4. Say "Alexa, open Jukebox" to each Echo and then a wish. The Echo then appears in JUKEIT and you assign it to a speaker under *Controlled from*.
+4. Say "Alexa, open my jukebox" to each Echo and then a wish. The Echo then appears in JUKEIT and you assign it to a speaker under *Controlled from*.
 
 Do not publish the skill. In development mode it works on all Echos of your own account.
 
 ## Good to know
 - The language model contains your own podcasts, playlists, people and speakers. After adding new ones, copy it again and rebuild.
-- The word "Jukebox" is always needed. A plain "Alexa, play …" still goes to Amazon.
+- The name can be changed in JUKEIT. A single common word such as "Jukebox" is not a good choice: on an Echo Show 15 it opened an app from the store.
+- The name is always needed. A plain "Alexa, play …" still goes to Amazon.
 - Echos in Amazon Kids mode may block the skill. This has not been tested yet.
 
 ---
@@ -43,7 +44,7 @@ Do not publish the skill. In development mode it works on all Echos of your own 
 
 Mit der Jukebox [JUKEIT](https://github.com/pivlersmom/party-jukebox) über deine Echos sprechen:
 
-> „Alexa, sage Jukebox, spiele die neueste Folge von … für Max“
+> „Alexa, öffne meine Jukebox“ – „Spiele die neueste Folge von … für Max“
 
 Jeder behält seine eigene Stelle im Podcast, und der Ton kommt aus dem Lautsprecher, den du dem Echo zugeordnet hast – aus jedem Lautsprecher in Music Assistant, er muss nicht mit Alexa gekoppelt sein.
 
@@ -67,11 +68,12 @@ Mit Nabu Casa brauchst du weder ein AWS-Konto noch einen offenen Port.
    - **JSON Editor**: Sprachmodell einfügen, speichern, **Build skill**
    - **Endpoint**: HTTPS, Adresse bei *Default Region* einfügen, Zertifikat *„My development endpoint has a certificate from a trusted certificate authority“*, speichern
    - **Test**: auf *Development* stellen
-4. Zu jedem Echo einmal „Alexa, öffne Jukebox“ sagen und dann einen Wunsch. Danach erscheint der Echo in JUKEIT, und du ordnest ihn unter *Wird bedient über* einem Lautsprecher zu.
+4. Zu jedem Echo einmal „Alexa, öffne meine Jukebox“ sagen und dann einen Wunsch. Danach erscheint der Echo in JUKEIT, und du ordnest ihn unter *Wird bedient über* einem Lautsprecher zu.
 
 Den Skill nicht veröffentlichen. Im Entwicklungsmodus läuft er auf allen Echos deines eigenen Kontos.
 
 ## Gut zu wissen
 - Das Sprachmodell enthält deine eigenen Podcasts, Playlists, Personen und Lautsprecher. Kommen neue dazu: neu kopieren und neu bauen.
-- Das Wort „Jukebox“ gehört immer dazu. Ein bloßes „Alexa, spiele …“ geht weiter an Amazon.
+- Den Rufnamen kannst du in JUKEIT ändern. Ein einzelnes Allerweltswort wie „Jukebox“ ist ungünstig: Auf einem Echo Show 15 öffnete sich damit eine App aus dem Store.
+- Der Rufname gehört immer dazu. Ein bloßes „Alexa, spiele …“ geht weiter an Amazon.
 - Echos im Kindermodus (Amazon Kids) blockieren den Skill möglicherweise. Das ist noch nicht getestet.
